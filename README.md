@@ -1,5 +1,4 @@
 # Entrega-do-Projeto
-Entrega do desafio DIO
 
 Laboratório Prático: Ataques de Força Bruta com Medusa e Medidas de Mitigação
 
