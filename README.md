@@ -1,4 +1,4 @@
-# Entrega-do-Desafio
+# Entrega-do-Projeto
 Entrega do desafio DIO
 
 Laboratório Prático: Ataques de Força Bruta com Medusa e Medidas de Mitigação
@@ -53,7 +53,6 @@ Para proteger ambientes reais contra os ataques simulados acima, recomenda-se a 
 Substituir protocolos sem criptografia (FTP, Telnet) por SFTP e SSH.
 Desabilitar login direto como `root` e priorizar autenticação via chaves SSH em vez de senhas.
 Restringir acesso anônimo e aplicar assinatura de pacotes no protocolo SMB.
-
 5. Proteção em Aplicações Web (WAF e CAPTCHA): Implementar desafios CAPTCHA após tentativas falhas de login e utilizar um Web Application Firewall (WAF) para mitigar requisições automatizadas.
 Autor
-Desenvolvido por [Carlos Bezerra da Silva Neto].
+[Carlos Bezerra da Silva Neto].
